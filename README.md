@@ -26,9 +26,6 @@
 
 - ✅ Merged PR [#6043](https://github.com/pybamm-team/PyBaMM/pull/6043) in [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) — _Nov 30_
 - ⬆️ Pushed to [PyBaMM](https://github.com/zensharma0512-a11y/PyBaMM) — _Nov 26_
-- 🔀 Opened PR [#6125](https://github.com/pybamm-team/PyBaMM/pull/6125) in [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) — _Nov 26_
-- 🔀 Opened PR [#1575](https://github.com/kiwix/kiwix-js/pull/1575) in [kiwix/kiwix-js](https://github.com/kiwix/kiwix-js) — _Nov 26_
-- 🍴 Forked [kiwix/kiwix-js](https://github.com/kiwix/kiwix-js) — _Nov 26_
 
 <!-- ACTIVITY:END -->
 
