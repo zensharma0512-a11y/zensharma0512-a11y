@@ -25,7 +25,6 @@
 <!-- ACTIVITY:START -->
 
 - ✅ Merged PR [#6125](https://github.com/pybamm-team/PyBaMM/pull/6125) in [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) — _Dec 27_
-- ✅ Merged PR [#6043](https://github.com/pybamm-team/PyBaMM/pull/6043) in [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) — _Nov 30_
 
 <!-- ACTIVITY:END -->
 
